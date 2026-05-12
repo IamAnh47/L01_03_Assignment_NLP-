@@ -1,0 +1,297 @@
+CO-BRANDING AND ADVERTISING AGREEMENT.
+THIS CO - BRANDING AND ADVERTISING AGREEMENT ( the " Agreement " ) is made as of June 21 , 1999 ( the " Effective Date " ) by and between I - ESCROW , INC . , with its principal place of business at 1730 S.
+Amphlett Blvd., Suite 233, San Mateo, California 94402 ("i-Escrow"), and 2THEMART.COM, INC.
+Having its principal place of business at 18301 Von Karman Avenue , 7th Floor , Irvine , California 92612 ( " 2TheMart " ).
+( a ) " CONTENT " means all content or information , in any medium , provided by a party to the other party for use in conjunction with the performance of its obligations hereunder , including without limitation any text , music , sound , photographs , video , graphics , data or software .
+Content provided by 2TheMart is referred to herein as " 2TheMart Content ".
+Content provided by i - Escrow is referred to herein as " i - Escrow Content.
+( b ) " CO - BRANDED SITE " means the web - site accessible through Domain Name , for the Services implemented by i - Escrow .
+The homepage of this web - site will visibly display both 2TheMart Marks and i - Escrow Marks .
+( c ) " CUSTOMERS " means all users .
+Who access Co - Branded Site.
+( d ) " DOMAIN NAME " means www.iescrow.com/2TheMart .
+( e ) " ESCROW SERVICES " means services for auction sellers and high bidders .
+Whereby an agent holds a buyer 's money in trust until the buyer approves the applicable item that was physically delivered , at which time the agent releases the buyer 's money to seller , after subtracting the escrow fees.
+( f ) " INFORMATION TRANSFER MECHANISM " means the mechanism .
+By which 2TheMart transfers to i - Escrow information to populate the applicable i - Escrow transaction and user registration forms.
+( g ) " LAUNCH DATE " means the first date .
+On which the Co - Branded Site is pointed to in all references to i - Escrow from 2TheMart auction site , and the Information Transfer Mechanism is publicly deployed ( post - beta ).
+( h ) " MARKS " means all domain names , trademarks and logos designated by a party for the other party 's use in conjunction with such other party 's performance under this Agreement .
+Marks designated by 2TheMart for i - Escrow 's use are referred to herein as " 2TheMart Marks ".
+Marks designated by i - Escrow for 2TheMart ' use are referred to herein as " i - Escrow Marks.
+( i ) " SERVICES " means i - Escrow 's implementation and performance of the Escrow Services as of the Effective Date , .
+As modified over time.
+( j ) " SHADOW SITE " means the site .
+Where Co - Branded Site is made available for 2TheMart 's testing of the Information Transfer Mechanism prior to being made publicly available.
+( k ) " TRANSACTION " means a transaction utilizing the Services .
+That actually closes and that was initiated by a Transaction Inquiry from a Customer.
+( l ) " TRANSACTION INQUIRY " means a Customer 's submission of i - Escrow 's standard New Transaction Inquiry form ( or its successor ) on or through the Co - Branded Pages .
+Currently this means entry of a description and price of merchandise by a user ( buyer or seller ) .
+Who agrees to abide by the terms and conditions of the Services , together with email address of the other party , regardless of whether or not any Transaction is completed.
+Source: 2THEMART COM INC, 10-12G, 8/26/1999.
+As set forth herein.
+2TheMart will promote Services to its auction users ( buyers and sellers ).
+I - Escrow shall develop Co - Branded Site , and develop the Information Transfer Mechanism working with 2TheMart to make Services available seamlessly to Customers.
+Each party shall be responsible for all development , hosting and other costs associated with the pages resident on their servers and all emails to users .
+Unless otherwise specified.
+The parties shall negotiate in good faith to determine the initial operation of the Information Transfer Mechanism and to describe such operation and development fees , in a statement of work ( " SOW " ) .
+Each party shall make available sufficient and qualified engineers .
+Available sufficient and qualified engineers.
+To negotiate the SOW.
+No SOW shall be binding on the parties .
+Unless mutually approved by both parties.
+In the event , either party may , in its sole discretion , terminate this Agreement by providing written notice .
+That the parties are unable to agree to an SOW within 2 months following the Effective Date.
+Providing written notice.
+The parties shall use commercially reasonable efforts to diligently implement their respective obligations under the SOW .
+Once approved.
+To diligently implement their respective obligations under the SOW.
+Upon completion of its duties under the SOW , a party shall notify the other party and provide the other party with the opportunity to test and evaluate its work .
+I - Escrow shall make available the Shadow Site for such testing in a timely manner .
+Each party shall reasonably cooperate with the other party in effectuating their respective duties under the SOW .
+The Information Transfer Mechanism shall not go live .
+Until its operation has been approved ( " Approval Date " ) by both parties , such approval not to be unreasonably withheld.
+Each party shall use good faith and reasonable efforts to expeditiously develop the Co - Branded Pages and the Information Transfer Mechanism .
+In the event , either party may terminate this Agreement by providing written notice .
+That , after using such efforts , the Launch Date has not occurred within 4 months following the Effective Date.
+Only one party has used good faith and reasonable development efforts.
+Only that party may exercise the foregoing right to terminate.
+I - Escrow may place banner advertising on the Co - Branded Site upon prior written approval of 2TheMart , .
+Which shall be at the discretion of 2TheMart.
+All advertising revenue arising from the banner ads shall be solely i - Escrow 's .
+I - Escrow shall not run banner advertisements on the Co - Branded Site for any of 2TheMart 's competitors .
+2TheMart shall provide in writing , a list of companies , including every time .
+They would like to exclude.
+They wish to change this list.
+The parties each shall in good faith work to provide reasonable service levels with respect to the operation of the portions of the Information Transfer Mechanism in their control .
+The parties shall meet , at least once per month either in person , or by telephone , to coordinate the implementation of this agreement over time .
+After Launch Date , 2TheMart will widely promote the Services :.
+It shall be possible.
+For the buyer or seller to initiate a Transaction Inquiry with i - Escrow , without having to re - enter all their personal or transaction related information.
+Adding links to Co - Branded Site in FAQ section of 2TheMart auctions.
+Adding links to Co - Branded Site on the seller listing pages of 2TheMart auctions.
+Displaying a text or graphic link to a page containing information about Services on all auction item pages and bidding pages to educate bidders about i - Escrow.
+2TheMart may use the " Escrow Services Description " attached in Exhibit A for creating such a page .
+After the Launch Date , i - Escrow shall pay 2TheMart advertising fees based on the number of Transaction Inquiries .
+This advertising fees shall consist of a per Transaction Inquiry amount calculated by multiplying 0.025 % by the amount of the average Transaction from all Customers in the preceding quarter .
+The formula for arriving at the per Transaction Inquiry amount may be revised from time to time during the term of this Agreement to reflect present market conditions ( " the Adjusted Rate " ) , but only by mutual.
+Consent of the parties after good faith discussions.
+The Adjusted Rate shall be added as an addendum to this Agreement .
+Within two ( 2 ) weeks following the end of each calendar quarter , i - Escrow shall provide to 2TheMart a report , describing for each quarter : the number of new registrations through the Co - Branded Pages ; the number of Transaction Inquiries from Customers ; the total number of Transactions from such inquiries ; the total dollar value of the Transactions .
+I - Escrow shall keep for one ( 1 ) year proper records and books of account relating to the computation of advertising payments owed to 2TheMart ( including , , the computation of the size of average Transaction ) .
+Once every twelve ( 12 ) months , 2TheMart through a CPA may inspect and audit such records to verify reports .
+Any such inspection will be conducted in a manner and with no less than fifteen ( 15 ) days notice .
+That does not unreasonably interfere with i - Escrow 's business activities.
+I - Escrow shall within two ( 2 ) weeks make any overdue payments disclosed by the audit .
+Such inspection shall be at 2TheMart 's expense.
+However , , i - Escrow shall immediately pay all cost of such audit.
+I - Escrow shall immediately pay all cost of such audit.
+If the audit reveals overdue payments in excess of ten percent ( 10 % ) of the payments owed to date.
+2TheMart hereby grants to i - Escrow a worldwide , non - exclusive right to use , reproduce , distribute , publicly perform , publicly display and digitally perform the 2TheMart Content soley with respect to and in conjunction with the Co - Branded Site all with the prior written consent of 2TheMart , for the term of this Agreement .
+I - Escrow hereby grants to 2TheMart a worldwide , non - exclusive right to use , reproduce , distribute , publicly perform , publicly display and digitally perform the i - Escrow Content on or in conjunction with 2TheMart auctions .
+Except , as between 2TheMart and i - Escrow.
+As otherwise provided in this Agreement.
+( a ) 2TheMart and its suppliers retain all rights , title and interest in and to all intellectual property rights embodied in or associated with the 2TheMart Content , and b ) i - Escrow and its suppliers retain all rights , title and interest in and to all intellectual property rights embodied in or associated with the i - Escrow Content and Co - Branded Site.
+There are no implied licenses under this Agreement.
+Any rights not expressly granted are reserved.
+Neither party shall exceed the scope of the rights granted hereunder .
+( a ) i - Escrow hereby grants to 2TheMart a non - exclusive , nontransferable right to use the i - Escrow Marks ( including without limitation the Domain Name ) in links to and advertisements and promotions for the Co - Branded Pages or the Services ; and.
+( b ) 2TheMart hereby grants to i - Escrow a non - exclusive , nontransferable right to use 2TheMart Marks ( including without limitation the Domain Name ) on the Co - Branded Pages , and for the performance of Services.
+The Mark owner may terminate the foregoing rights ; alternatively , instead of terminating the right in total ,.
+If , in its reasonable discretion , the other party 's use of the Marks tarnishes , blurs or dilutes the quality associated with the Marks or the associated goodwill and such problem is not cured within ten ( 10 ) days of notice of breach.
+Alternatively , instead of terminating the right in total ,.
+Owner may specify .
+That certain pages of the other party 's web - site may not contain the Marks.
+Title to and ownership of the owner 's Marks shall remain with the owner .
+The receiving party shall use the Marks exactly in the form provided and in conformance with any trademark usage policies .
+The other party shall not take any action inconsistent with the owner 's ownership of the Marks.
+Any benefits accruing from use of such Marks shall automatically vest in the owner.
+The other party shall not form any combination marks with the other party 's Marks .
+That the Domain Name is deemed a combination mark.
+Neither party shall use the Domain Name for any purpose except or attempt to register the Domain Name.
+As expressly provided herein.
+To register the Domain Name.
+The parties will jointly cooperate on any enforcement action of infringement of the Domain Name.
+All rights ( under any applicable intellectual property right ) granted herein are not sublicenseable ,.
+Transferable or assignable.
+Either party may use a third party web host.
+All actions or failures to act of the web host , were the actions or failures to act taken by the applicable party , shall be deemed a breach of this Agreement.
+To act of the web host.
+That would be a breach of this Agreement.
+Were the actions or failures to act taken by the applicable party.
+A breach of this Agreement.
+In addition , 2TheMart may grant sublicenses to companies to the extent .
+That 2TheMart has a business relationship with.
+That 2TheMart Content is visible from such company 's web - site through a link or other means.
+2TheMart shall not provide any 2TheMart Content.
+I - Escrow shall not provide any i - Escrow Content , ; and ( f ) is materially false , misleading or inaccurate.
+I - Escrow shall not provide any i - Escrow Content ,.
+That ( a ) infringes any third party 's copyright , patent , trademark , trade secret or other proprietary rights or rights of publicity or privacy.
+That ( b ) violates any law , statute , ordinance or regulation ( including without limitation the laws and regulations governing export control , unfair competition , antidiscrimination or false advertising ).
+That ( c ) is defamatory , trade libelous , unlawfully threatening or unlawfully harassing.
+That ( d ) is obscene , harmful to minors or child pornographic.
+That ( e ) contains any viruses , Trojan horses , worms , time bombs , cancelbots or other computer programming routines that are intended to damage , detrimentally interfere with , surreptitiously intercept or expropriate any system , data or personal information.
+( f ) is materially false , misleading or inaccurate.
+I - Escrow will comply with all laws and regulations and act as an Independent Escrow Agent as per the guidelines of California Escrow Law ( California Financial Code Section17000 et seq . , or its successor ) .
+The California Escrow Law shall prevail .
+Should any of the terms , conditions or provisions of this Agreement conflict with the California Escrow Law , its rules or regulations , which govern i - Escrow 's business practices.
+That i - Escrow reasonably believes such a conflict exists.
+I - Escrow will give 2TheMart written notice of such conflict.
+The parties will use their best efforts to resolve such conflict.
+EACH PARTY PROVIDES ALL MATERIALS AND SERVICES TO THE OTHER PARTY " . ".
+AS IS.
+EACH PARTY DISCLAIMS ALL WARRANTIES AND CONDITIONS , EXPRESS , IMPLIED OR STATUTORY , INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF TITLE , NON-.
+INFRINGEMENT, MERCHANTABILITY ANDFITNESS FOR A PARTICULAR PURPOSE.
+Each party acknowledges .
+That it has not entered into this Agreement in reliance upon any warranty or representation except those specifically set forth herein.
+The term of this Agreement shall continue for one ( 1 ) year following the Launch Date , .
+Unless earlier terminated as provided herein.
+This Agreement may be renewed for any number of successive one ( 1 ) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement .
+A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty ( 30 ) days before the expiration of the term then in effect .
+In the event , the term of this Agreement shall be automatically renewed for another one ( 1 ) year .
+That either party does not give such notice.
+In addition to other remedies , by providing written notice , a party may immediately terminate this Agreement : ( a ) , or ( b ).
+That may be available to it.
+( a ) , or ( b ).
+If the other party materially breaches this Agreement and fails to cure that breach within sixty ( 60 ) days after receiving written notice of the breach.
+As provided in Sections 2.2 [ INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT ] , 2.4.
+[RESTRICTIONS ON COMMUNICATIONS], or 12.4.
+If a majority of the equity securities of either 2TheMart or i-Escrow, Inc.
+( ) are acquired by another company during the term of this Agreement either company may terminate this Agreement , without liability , by giving a thirty ( 30 ) days written notice to the other party .
+Except that i - Escrow may sell all or a majority of its equity securities or voting interests to i-Escrow.com , and i-Escrow.com may sell all or a majority of its equity securities or voting interests to i - Escrow 's existing shareholders , without triggering the foregoing.
+Giving a thirty ( 30 ) days written notice to the other party.
+Either party may terminate or suspend this Agreement effective immediately and without liability upon written notice to the other party :.
+If any one of the following events occurs.
+( a ) the other party files a voluntary petition in bankruptcy or otherwise seeks protection under any law for the protection of debtors ;.
+( b ) a proceeding is instituted against the other party under any provision of any bankruptcy laws ;.
+Which is not dismissed within ninety ( 90 ) days.
+( c ) the other party is adjudged bankrupt ;.
+( d ) a court assumes jurisdiction of all or a substantial portion of the assets of the other party under a reorganization law ;.
+( e ) a trustee or receiver is appointed by a court for all or a substantial portion of the assets of the other party ;.
+The other party becomes insolvent , ceases or suspends all or substantially all of its business.
+( g ) the other party makes an assignment of the majority of its assets for the benefit of its creditors .
+( a ) all rights granted herein shall terminate.
+( c ) each party shall remove the other party 's content and Marks from their servers.
+Notwithstanding the foregoing , , all provisions of this Agreement shall survive to the extent necessary .
+Unless this Agreement was terminated for a material breach.
+For i - Escrow to complete any Customer transactions which are pending at the time of expiration or termination.
+Sections 1 , 7 , 8.5 [ EFFECTS OF TERMINATION ] , 9 , 10 , 11 and 12 shall survive expiration or termination of this Agreement .
+Each party ( the " Indemnifying Party " ) shall indemnify the other party ( the " Indemnified Party " ) against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees , .
+Which the Indemnified Party may incur as a result of claims in any form by third parties arising from the Indemnifying Party 's acts , omissions or misrepresentations to the extent that the Indemnified Party is deemed a principal of the Indemnifying Party.
+In addition , 2TheMart shall indemnify i - Escrow against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees , .
+Which i - Escrow may incur as a result of claims in any form by third parties arising from 2TheMart Content.
+In addition , i - Escrow shall indemnify 2TheMart against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees ,.
+Which 2TheMart may incur as a result of claims in any form by third parties arising from i - Escrow.
+Content and or the Services provided to Customers.
+The foregoing obligations are conditioned on the Indemnified Party ( i ) giving the Indemnifying Party notice of the relevant claim.
+The foregoing obligations are conditioned on the Indemnified Party ( ii ) cooperating with the Indemnifying Party , at the Indemnifying Party 's expense , in the defense of such claim , and.
+The foregoing obligations are conditioned on the Indemnified Party ( iii ) giving the Indemnifying Party the right to control the defense and settlement of any such claim , except .
+The Indemnified Party shall have the right to participate in the defense at its expense .
+EVEN IF THE PARTIES ARE AWARE OF THE POSSIBILITY OF SUCH DAMAGES.
+A party 's " Confidential Information " is defined as any confidential or proprietary information of a party.
+Which is disclosed to the other party in a writing marked confidential or , if disclosed orally , is identified as confidential at the time of disclosure and is subsequently reduced to a writing marked confidential and delivered to the.
+Other party within ten (10) days of disclosure.
+Each party shall hold the other party 's Confidential Information in confidence and shall not disclose such Confidential Information to third parties nor use the other party 's Confidential Information for any purpose other than .
+Such restrictions shall not apply to Confidential Information .
+Which ( a ) is already known by the recipient.
+Which ( b ) becomes , through no act or fault of the recipient , publicly known.
+Which ( c ) is received by recipient from a third party without a restriction on disclosure or use , or.
+Which ( d ) is independently developed by recipient without reference to the Confidential Information.
+The restriction on disclosure shall not apply to Confidential Information .
+Which is required to be disclosed by a court or government agency.
+Upon expiration or termination of this Agreement , within fourteen ( 14 ) days of the other party 's request , each party will return all Confidential Information and other deliverables to the requesting party .
+This Agreement will be governed and construed in accordance with the laws of the State of California without giving effect to conflict of laws principles .
+Both parties submit to personal jurisdiction in California and further agree .
+That any cause of action arising under this Agreement shall be brought in a court in Orange County , California.
+HEADINGS.
+The remaining provisions will continue in full force without being impaired or invalidated in any way .
+If any provision herein is held to be invalid or unenforceable for any reason.
+Being impaired or invalidated in any way.
+The parties agree to replace any invalid provision with a valid provision .
+To replace any invalid provision with a valid provision.
+That most closely approximates the intent and economic effect of the invalid provision.
+Headings are for reference purposes only and in no way define , limit , construe or describe the scope or extent of such section .
+Prior to the release of any press releases or other similar promotional materials related to this Agreement , the releasing party shall submit a written request for approval to the other party with a copy of the materials ,.
+To be released.
+Which.
+Request shall be made no less than three ( 3 ) business days prior to the requested release date .
+A party shall not unreasonably withhold or delay the granting of its approval of such materials.
+Such approval shall be provided to the other party within one ( 1 ) business day of receipt.
+Except , , the party so affected , upon giving prompt notice to the other party , shall be excused from such performance to the extent of such prevention , restriction or interference .
+As otherwise provided.
+If performance hereunder ( other than payment ) is prevented , restricted or interfered with by any act or condition whatsoever beyond the reasonable control of a party ( a " force majeure event " ).
+Giving prompt notice to the other party.
+However , , either party can terminate this Agreement , without penalty .
+If a force majeure event interferes with the operation of this Agreement for sixty ( 60 ) days or more.
+Notwithstanding the foregoing , the occurrence of any force majeure event shall not limit either party 's obligations under Section 9 with respect to any third party claim .
+As to which the other party seeks indemnification.
+The parties are independent contractors.
+No agency , partnership , joint venture , employee- employer or franchisor - franchisee relationship is.
+Intended or created by this Agreement .
+Neither party shall make any warranties or representations on behalf of the other party .
+Any notices hereunder shall be given to the appropriate party at the address specified below or at such other address .
+As the party shall specify in writing.
+Notice shall be deemed given : upon personal delivery ; ; or :.
+If sent by fax , upon confirmation of receipt.
+If sent by a reputable overnight courier with tracking capabilities , one ( 1 ) day after the date of mailing.
+To i-Escrow: i-Escrow, Inc. 1730 South Amphlett Blvd., #215 San Mateo, CA 94402 Fax no.
+(650) 638-7890 Attention:.
+President.
+With copy to: Fred M.
+Greguras, Esq.
+Legal Counsel of i-Escrow Fenwick & West LLP Two Palo Alto Square Palo Alto, CA 94306.
+To 2TheMart: Dominic J.
+Magliarditi President 18301 Von Karman Avenue, 7th Floor Irvine, CA 92612 Fax no.
+(949) 477-1221.
+This Agreement may be executed in one or more counterparts , .
+Each of which shall be deemed an original and all of which shall be taken together and deemed to be one instrument.
+The parties agree to act in good faith with respect to each provision of this Agreement and any dispute .
+To act in good faith with respect to each provision of this Agreement and any dispute.
+The parties agree to sign and/or provide such additional documents and/or information .
+To sign and/or provide such additional documents and/or information.
+As may reasonably be required to carry out the intent of this Agreement and to effectuate its purposes.
+The rights and remedies provided herein will be cumulative and not exclusive of any other rights or remedies provided by law or otherwise .
+No failure or forbearance by either party to exercise any right or insist upon or enforce performance of any obligation hereunder shall be deemed a waiver or relinquishment to any extent of that or any other right or obligation , in that or any other instance ; rather ,.
+Same shall be and shall remain in full force and effect .
+Any waiver of any right of a party or any obligation of the other party hereunder must be made in a writing signed by the arty waiving such right or obligation .
+This Agreement contains the entire understanding of the parties hereto with respect to the transactions and matters contemplated hereby , supersedes all previous Agreements between i - Escrow and 2TheMart concerning the subject matter ( except for the Confidential Agreement Dated January 4 1999 , ) .
+Which shall survive this Agreement.
+No amendments or supplements to this Agreement will be effective for any purpose except by a written Agreement signed by the parties .
+No party hereto has relied on any statement , representation or promise of any party or with any other officer , agent , employee or attorney for the other party in executing this Agreement .
+Executing this Agreement.
+Except as expressly stated herein.
+2THEMART.COM, INC.:.
+I-ESCROW, INC.:.
+By:/s/Dominic J.
+Magliarditi By:/s/Sanjay Bajaj Name: Dominic J.
+Magliarditi Name: Sanjay Bajaj Title: President Title: VP Business Development Date: 6/21/99 Date: 6/11/99.
+EXHIBIT A.
+ESCROW SERVICES DESCRIPTION.
+Successful completion of a transaction involves exchange of merchandise with payment .
+The buyer has to be satisfied.
+She received.
+What they thought they were getting.
+The seller has to be sure.
+To be sure.
+He / she gets paid.
+I - Escrow holds payment from the buyer in trust .
+Until the seller sends the merchandise to the buyer.
+I - Escrow forwards the payment to the seller by writing a check .
+Once the buyer accepts the merchandise.
+Writing a check.
+Your end of auction email contains links to i - Escrow.
+When an auction ends.
+You go through the following steps to complete your transaction .
+Once you have signed up with i - Escrow.
+To complete your transaction.
+Start a transaction by entering the description and price of the merchandise along with email address of the other party .
+The other party receives an email from i - Escrow requesting an acknowledgement of the terms of the transaction .
+The buyer pays i - Escrow the agreed upon price , by credit card or other means .
+Once the transaction is acknowledged by the other party.
+4 . i - Escrow informs the seller , requesting them to ship the merchandise directly to the buyer .
+That payment has been received.
+Requesting them to ship the merchandise directly to the buyer.
+The seller provides i - Escrow with the tracking number of the shipment .
+The buyer receives and accepts the merchandise .
+7 . i - Escrow sends the check to the seller .
+For more information about I - Escrow , visit their web - site at www.iescrow.com.

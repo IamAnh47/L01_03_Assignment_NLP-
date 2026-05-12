@@ -1,0 +1,83 @@
+[
+  {
+    "clause_id": "C001",
+    "text": "\"ESCROW SERVICES\" means services for auction sellers and high bidders whereby an agent holds a buyer's money in trust until the buyer approves the applicable item that was physically delivered, at which time the agent releases the buyer's money to seller, after subtracting the escrow fees.",
+    "intent": "Definition",
+    "entities": [
+      {"text": "agent", "label": "PARTY"},
+      {"text": "buyer", "label": "PARTY"},
+      {"text": "seller", "label": "PARTY"},
+      {"text": "escrow fees", "label": "MONEY"}
+    ],
+    "semantic_roles": {
+      "Agent": "agent",
+      "Predicate": "holds",
+      "Theme": "buyer's money",
+      "Condition": "until the buyer approves the applicable item"
+    }
+  },
+  {
+    "clause_id": "C002",
+    "text": "After the Launch Date, i-Escrow shall pay 2TheMart advertising fees based on the number of Transaction Inquiries. This advertising fees shall consist of a per Transaction Inquiry amount calculated by multiplying 0.025% by the amount of the average Transaction from all Customers in the preceding quarter.",
+    "intent": "Obligation",
+    "entities": [
+      {"text": "i-Escrow", "label": "PARTY"},
+      {"text": "2TheMart", "label": "PARTY"},
+      {"text": "0.025%", "label": "RATE"}
+    ],
+    "semantic_roles": {
+      "Agent": "i-Escrow",
+      "Predicate": "shall pay",
+      "Recipient": "2TheMart",
+      "Theme": "advertising fees"
+    }
+  },
+  {
+    "clause_id": "C003",
+    "text": "Once every twelve (12) months, 2TheMart through a CPA may inspect and audit such records to verify reports.",
+    "intent": "Right",
+    "entities": [
+      {"text": "2TheMart", "label": "PARTY"},
+      {"text": "CPA", "label": "PARTY"},
+      {"text": "twelve (12) months", "label": "DATE"}
+    ],
+    "semantic_roles": {
+      "Agent": "2TheMart",
+      "Predicate": "may inspect and audit",
+      "Theme": "such records",
+      "Time": "Once every twelve (12) months"
+    }
+  },
+  {
+    "clause_id": "C004",
+    "text": "2TheMart shall not provide any 2TheMart Content, and i-Escrow shall not provide any i-Escrow Content, that infringes any third party's copyright, patent, trademark, trade secret or other proprietary rights or rights of publicity or privacy.",
+    "intent": "Prohibition",
+    "entities": [
+      {"text": "2TheMart", "label": "PARTY"},
+      {"text": "i-Escrow", "label": "PARTY"},
+      {"text": "third party", "label": "PARTY"},
+      {"text": "copyright", "label": "LAW"}
+    ],
+    "semantic_roles": {
+      "Agent": "2TheMart and i-Escrow",
+      "Predicate": "shall not provide",
+      "Theme": "Content that infringes third party's rights"
+    }
+  },
+  {
+    "clause_id": "C005",
+    "text": "If a majority of the equity securities of either 2TheMart or i-Escrow, Inc. are acquired by another company during the term of this Agreement either company may terminate this Agreement, without liability, by giving a thirty (30) days written notice to the other party.",
+    "intent": "Termination Condition",
+    "entities": [
+      {"text": "2TheMart", "label": "PARTY"},
+      {"text": "i-Escrow, Inc.", "label": "PARTY"},
+      {"text": "thirty (30) days", "label": "DATE"}
+    ],
+    "semantic_roles": {
+      "Condition": "majority of equity securities are acquired by another company",
+      "Agent": "either company",
+      "Predicate": "may terminate",
+      "Theme": "this Agreement"
+    }
+  }
+]

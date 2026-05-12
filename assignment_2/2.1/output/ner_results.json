@@ -1,0 +1,1742 @@
+[
+  {
+    "clause": "CO-BRANDING AND ADVERTISING AGREEMENT.",
+    "entities": []
+  },
+  {
+    "clause": "THIS CO - BRANDING AND ADVERTISING AGREEMENT ( the \" Agreement \" ) is made as of June 21 , 1999 ( the \" Effective Date \" ) by and between I - ESCROW , INC . , with its principal place of business at 1730 S. Amphlett Blvd . , Suite 233 , San Mateo , California 94402 ( \" i - Escrow \" ) , and 2THEMART.COM , INC . having its principal place of business at 18301 Von Karman Avenue , 7th Floor , Irvine , California 92612 ( \" 2TheMart \" ) .",
+    "entities": [
+      {
+        "text": "I - ESCROW , INC .",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "S. Amphlett Blvd",
+        "label": "LOCATION"
+      },
+      {
+        "text": "San Mateo",
+        "label": "LOCATION"
+      },
+      {
+        "text": "California",
+        "label": "LOCATION"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2THEMART.COM , INC .",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "Von Karman Avenue",
+        "label": "LOCATION"
+      },
+      {
+        "text": "Irvine",
+        "label": "LOCATION"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "( a ) \" CONTENT \" means all content or information , in any medium , provided by a party to the other party for use in conjunction with the performance of its obligations hereunder , including without limitation any text , music , sound , photographs , video , graphics , data or software .",
+    "entities": []
+  },
+  {
+    "clause": "Content provided by 2TheMart is referred to herein as \" 2TheMart Content \".",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart Content",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "Content provided by i - Escrow is referred to herein as \" i - Escrow Content.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "( b ) \" CO - BRANDED SITE \" means the web - site accessible through Domain Name , for the Services implemented by i - Escrow .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "The homepage of this web - site will visibly display both 2TheMart Marks and i - Escrow Marks .",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "( c ) \" CUSTOMERS \" means all users .",
+    "entities": []
+  },
+  {
+    "clause": "Who access Co - Branded Site.",
+    "entities": []
+  },
+  {
+    "clause": "( d ) \" DOMAIN NAME \" means www.iescrow.com/2TheMart .",
+    "entities": []
+  },
+  {
+    "clause": "( e ) \" ESCROW SERVICES \" means services for auction sellers and high bidders .",
+    "entities": []
+  },
+  {
+    "clause": "Whereby an agent holds a buyer 's money in trust until the buyer approves the applicable item that was physically delivered , at which time the agent releases the buyer 's money to seller , after subtracting the escrow fees.",
+    "entities": []
+  },
+  {
+    "clause": "( f ) \" INFORMATION TRANSFER MECHANISM \" means the mechanism .",
+    "entities": []
+  },
+  {
+    "clause": "By which 2TheMart transfers to i - Escrow information to populate the applicable i - Escrow transaction and user registration forms.",
+    "entities": []
+  },
+  {
+    "clause": "( g ) \" LAUNCH DATE \" means the first date .",
+    "entities": []
+  },
+  {
+    "clause": "On which the Co - Branded Site is pointed to in all references to i - Escrow from 2TheMart auction site , and the Information Transfer Mechanism is publicly deployed ( post - beta ).",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "2TheMart auction site",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "( h ) \" MARKS \" means all domain names , trademarks and logos designated by a party for the other party 's use in conjunction with such other party 's performance under this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "Marks designated by 2TheMart for i - Escrow 's use are referred to herein as \" 2TheMart Marks \".",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Marks designated by i - Escrow for 2TheMart ' use are referred to herein as \" i - Escrow Marks.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "( i ) \" SERVICES \" means i - Escrow 's implementation and performance of the Escrow Services as of the Effective Date , .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "As modified over time.",
+    "entities": []
+  },
+  {
+    "clause": "( j ) \" SHADOW SITE \" means the site .",
+    "entities": []
+  },
+  {
+    "clause": "Where Co - Branded Site is made available for 2TheMart 's testing of the Information Transfer Mechanism prior to being made publicly available.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "( k ) \" TRANSACTION \" means a transaction utilizing the Services .",
+    "entities": []
+  },
+  {
+    "clause": "That actually closes and that was initiated by a Transaction Inquiry from a Customer.",
+    "entities": []
+  },
+  {
+    "clause": "( l ) \" TRANSACTION INQUIRY \" means a Customer 's submission of i - Escrow 's standard New Transaction Inquiry form ( or its successor ) on or through the Co - Branded Pages .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Currently this means entry of a description and price of merchandise by a user ( buyer or seller ) .",
+    "entities": []
+  },
+  {
+    "clause": "Who agrees to abide by the terms and conditions of the Services , together with email address of the other party , regardless of whether or not any Transaction is completed.",
+    "entities": []
+  },
+  {
+    "clause": "Source: 2THEMART COM INC, 10-12G, 8/26/1999.",
+    "entities": [
+      {
+        "text": "2THEMART COM INC,",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "As set forth herein.",
+    "entities": []
+  },
+  {
+    "clause": "2TheMart will promote Services to its auction users ( buyers and sellers ).",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow shall develop Co - Branded Site , and develop the Information Transfer Mechanism working with 2TheMart to make Services available seamlessly to Customers.",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Each party shall be responsible for all development , hosting and other costs associated with the pages resident on their servers and all emails to users .",
+    "entities": []
+  },
+  {
+    "clause": "Unless otherwise specified.",
+    "entities": []
+  },
+  {
+    "clause": "The parties shall negotiate in good faith to determine the initial operation of the Information Transfer Mechanism and to describe such operation and development fees , in a statement of work ( \" SOW \" ) .",
+    "entities": []
+  },
+  {
+    "clause": "Each party shall make available sufficient and qualified engineers .",
+    "entities": []
+  },
+  {
+    "clause": "Available sufficient and qualified engineers.",
+    "entities": []
+  },
+  {
+    "clause": "To negotiate the SOW.",
+    "entities": []
+  },
+  {
+    "clause": "No SOW shall be binding on the parties .",
+    "entities": []
+  },
+  {
+    "clause": "Unless mutually approved by both parties.",
+    "entities": []
+  },
+  {
+    "clause": "In the event , either party may , in its sole discretion , terminate this Agreement by providing written notice .",
+    "entities": []
+  },
+  {
+    "clause": "That the parties are unable to agree to an SOW within 2 months following the Effective Date.",
+    "entities": []
+  },
+  {
+    "clause": "Providing written notice.",
+    "entities": []
+  },
+  {
+    "clause": "The parties shall use commercially reasonable efforts to diligently implement their respective obligations under the SOW .",
+    "entities": []
+  },
+  {
+    "clause": "Once approved.",
+    "entities": []
+  },
+  {
+    "clause": "To diligently implement their respective obligations under the SOW.",
+    "entities": []
+  },
+  {
+    "clause": "Upon completion of its duties under the SOW , a party shall notify the other party and provide the other party with the opportunity to test and evaluate its work .",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow shall make available the Shadow Site for such testing in a timely manner .",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Each party shall reasonably cooperate with the other party in effectuating their respective duties under the SOW .",
+    "entities": []
+  },
+  {
+    "clause": "The Information Transfer Mechanism shall not go live .",
+    "entities": []
+  },
+  {
+    "clause": "Until its operation has been approved ( \" Approval Date \" ) by both parties , such approval not to be unreasonably withheld.",
+    "entities": []
+  },
+  {
+    "clause": "Each party shall use good faith and reasonable efforts to expeditiously develop the Co - Branded Pages and the Information Transfer Mechanism .",
+    "entities": []
+  },
+  {
+    "clause": "In the event , either party may terminate this Agreement by providing written notice .",
+    "entities": []
+  },
+  {
+    "clause": "That , after using such efforts , the Launch Date has not occurred within 4 months following the Effective Date.",
+    "entities": []
+  },
+  {
+    "clause": "Only one party has used good faith and reasonable development efforts.",
+    "entities": []
+  },
+  {
+    "clause": "Only that party may exercise the foregoing right to terminate.",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow may place banner advertising on the Co - Branded Site upon prior written approval of 2TheMart , .",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart , .",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Which shall be at the discretion of 2TheMart.",
+    "entities": [
+      {
+        "text": "2TheMart.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "All advertising revenue arising from the banner ads shall be solely i - Escrow 's .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall not run banner advertisements on the Co - Branded Site for any of 2TheMart 's competitors .",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "2TheMart shall provide in writing , a list of companies , including every time .",
+    "entities": []
+  },
+  {
+    "clause": "They would like to exclude.",
+    "entities": []
+  },
+  {
+    "clause": "They wish to change this list.",
+    "entities": []
+  },
+  {
+    "clause": "The parties each shall in good faith work to provide reasonable service levels with respect to the operation of the portions of the Information Transfer Mechanism in their control .",
+    "entities": []
+  },
+  {
+    "clause": "The parties shall meet , at least once per month either in person , or by telephone , to coordinate the implementation of this agreement over time .",
+    "entities": []
+  },
+  {
+    "clause": "After Launch Date , 2TheMart will widely promote the Services :.",
+    "entities": []
+  },
+  {
+    "clause": "It shall be possible.",
+    "entities": []
+  },
+  {
+    "clause": "For the buyer or seller to initiate a Transaction Inquiry with i - Escrow , without having to re - enter all their personal or transaction related information.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Adding links to Co - Branded Site in FAQ section of 2TheMart auctions.",
+    "entities": [
+      {
+        "text": "FAQ",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "2TheMart auctions.",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "Adding links to Co - Branded Site on the seller listing pages of 2TheMart auctions.",
+    "entities": [
+      {
+        "text": "2TheMart auctions.",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "Displaying a text or graphic link to a page containing information about Services on all auction item pages and bidding pages to educate bidders about i - Escrow.",
+    "entities": [
+      {
+        "text": "i - Escrow.",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "2TheMart may use the \" Escrow Services Description \" attached in Exhibit A for creating such a page .",
+    "entities": []
+  },
+  {
+    "clause": "After the Launch Date , i - Escrow shall pay 2TheMart advertising fees based on the number of Transaction Inquiries .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "This advertising fees shall consist of a per Transaction Inquiry amount calculated by multiplying 0.025 % by the amount of the average Transaction from all Customers in the preceding quarter .",
+    "entities": []
+  },
+  {
+    "clause": "The formula for arriving at the per Transaction Inquiry amount may be revised from time to time during the term of this Agreement to reflect present market conditions ( \" the Adjusted Rate \" ) , but only by mutual.",
+    "entities": []
+  },
+  {
+    "clause": "Consent of the parties after good faith discussions.",
+    "entities": []
+  },
+  {
+    "clause": "The Adjusted Rate shall be added as an addendum to this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "Within two ( 2 ) weeks following the end of each calendar quarter , i - Escrow shall provide to 2TheMart a report , describing for each quarter : the number of new registrations through the Co - Branded Pages ; the number of Transaction Inquiries from Customers ; the total number of Transactions from such inquiries ; the total dollar value of the Transactions .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall keep for one ( 1 ) year proper records and books of account relating to the computation of advertising payments owed to 2TheMart ( including , , the computation of the size of average Transaction ) .",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Once every twelve ( 12 ) months , 2TheMart through a CPA may inspect and audit such records to verify reports .",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Any such inspection will be conducted in a manner and with no less than fifteen ( 15 ) days notice .",
+    "entities": []
+  },
+  {
+    "clause": "That does not unreasonably interfere with i - Escrow 's business activities.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall within two ( 2 ) weeks make any overdue payments disclosed by the audit .",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Such inspection shall be at 2TheMart 's expense.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "However , , i - Escrow shall immediately pay all cost of such audit.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall immediately pay all cost of such audit.",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "If the audit reveals overdue payments in excess of ten percent ( 10 % ) of the payments owed to date.",
+    "entities": []
+  },
+  {
+    "clause": "2TheMart hereby grants to i - Escrow a worldwide , non - exclusive right to use , reproduce , distribute , publicly perform , publicly display and digitally perform the 2TheMart Content soley with respect to and in conjunction with the Co - Branded Site all with the prior written consent of 2TheMart , for the term of this Agreement .",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow hereby grants to 2TheMart a worldwide , non - exclusive right to use , reproduce , distribute , publicly perform , publicly display and digitally perform the i - Escrow Content on or in conjunction with 2TheMart auctions .",
+    "entities": [
+      {
+        "text": "I",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "- Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "Except , as between 2TheMart and i - Escrow.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "As otherwise provided in this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "( a ) 2TheMart and its suppliers retain all rights , title and interest in and to all intellectual property rights embodied in or associated with the 2TheMart Content , and b ) i - Escrow and its suppliers retain all rights , title and interest in and to all intellectual property rights embodied in or associated with the i - Escrow Content and Co - Branded Site.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "There are no implied licenses under this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "Any rights not expressly granted are reserved.",
+    "entities": []
+  },
+  {
+    "clause": "Neither party shall exceed the scope of the rights granted hereunder .",
+    "entities": []
+  },
+  {
+    "clause": "( a ) i - Escrow hereby grants to 2TheMart a non - exclusive , nontransferable right to use the i - Escrow Marks ( including without limitation the Domain Name ) in links to and advertisements and promotions for the Co - Branded Pages or the Services ; and.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "( b ) 2TheMart hereby grants to i - Escrow a non - exclusive , nontransferable right to use 2TheMart Marks ( including without limitation the Domain Name ) on the Co - Branded Pages , and for the performance of Services.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "The Mark owner may terminate the foregoing rights ; alternatively , instead of terminating the right in total ,.",
+    "entities": []
+  },
+  {
+    "clause": "If , in its reasonable discretion , the other party 's use of the Marks tarnishes , blurs or dilutes the quality associated with the Marks or the associated goodwill and such problem is not cured within ten ( 10 ) days of notice of breach.",
+    "entities": []
+  },
+  {
+    "clause": "Alternatively , instead of terminating the right in total ,.",
+    "entities": []
+  },
+  {
+    "clause": "Owner may specify .",
+    "entities": []
+  },
+  {
+    "clause": "That certain pages of the other party 's web - site may not contain the Marks.",
+    "entities": []
+  },
+  {
+    "clause": "Title to and ownership of the owner 's Marks shall remain with the owner .",
+    "entities": []
+  },
+  {
+    "clause": "The receiving party shall use the Marks exactly in the form provided and in conformance with any trademark usage policies .",
+    "entities": []
+  },
+  {
+    "clause": "The other party shall not take any action inconsistent with the owner 's ownership of the Marks.",
+    "entities": []
+  },
+  {
+    "clause": "Any benefits accruing from use of such Marks shall automatically vest in the owner.",
+    "entities": []
+  },
+  {
+    "clause": "The other party shall not form any combination marks with the other party 's Marks .",
+    "entities": []
+  },
+  {
+    "clause": "That the Domain Name is deemed a combination mark.",
+    "entities": []
+  },
+  {
+    "clause": "Neither party shall use the Domain Name for any purpose except or attempt to register the Domain Name.",
+    "entities": []
+  },
+  {
+    "clause": "As expressly provided herein.",
+    "entities": []
+  },
+  {
+    "clause": "To register the Domain Name.",
+    "entities": []
+  },
+  {
+    "clause": "The parties will jointly cooperate on any enforcement action of infringement of the Domain Name.",
+    "entities": []
+  },
+  {
+    "clause": "All rights ( under any applicable intellectual property right ) granted herein are not sublicenseable ,.",
+    "entities": []
+  },
+  {
+    "clause": "Transferable or assignable.",
+    "entities": []
+  },
+  {
+    "clause": "Either party may use a third party web host.",
+    "entities": []
+  },
+  {
+    "clause": "All actions or failures to act of the web host , were the actions or failures to act taken by the applicable party , shall be deemed a breach of this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "To act of the web host.",
+    "entities": []
+  },
+  {
+    "clause": "That would be a breach of this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "Were the actions or failures to act taken by the applicable party.",
+    "entities": []
+  },
+  {
+    "clause": "A breach of this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "In addition , 2TheMart may grant sublicenses to companies to the extent .",
+    "entities": []
+  },
+  {
+    "clause": "That 2TheMart has a business relationship with.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "That 2TheMart Content is visible from such company 's web - site through a link or other means.",
+    "entities": []
+  },
+  {
+    "clause": "2TheMart shall not provide any 2TheMart Content.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall not provide any i - Escrow Content , ; and ( f ) is materially false , misleading or inaccurate.",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i -",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow shall not provide any i - Escrow Content ,.",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "That ( a ) infringes any third party 's copyright , patent , trademark , trade secret or other proprietary rights or rights of publicity or privacy.",
+    "entities": []
+  },
+  {
+    "clause": "That ( b ) violates any law , statute , ordinance or regulation ( including without limitation the laws and regulations governing export control , unfair competition , antidiscrimination or false advertising ).",
+    "entities": []
+  },
+  {
+    "clause": "That ( c ) is defamatory , trade libelous , unlawfully threatening or unlawfully harassing.",
+    "entities": []
+  },
+  {
+    "clause": "That ( d ) is obscene , harmful to minors or child pornographic.",
+    "entities": []
+  },
+  {
+    "clause": "That ( e ) contains any viruses , Trojan horses , worms , time bombs , cancelbots or other computer programming routines that are intended to damage , detrimentally interfere with , surreptitiously intercept or expropriate any system , data or personal information.",
+    "entities": []
+  },
+  {
+    "clause": "( f ) is materially false , misleading or inaccurate.",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow will comply with all laws and regulations and act as an Independent Escrow Agent as per the guidelines of California Escrow Law ( California Financial Code Section17000 et seq . , or its successor ) .",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "California Escrow Law",
+        "label": "LEGISLATION/ACT"
+      },
+      {
+        "text": "California Financial Code",
+        "label": "LEGISLATION/ACT"
+      }
+    ]
+  },
+  {
+    "clause": "The California Escrow Law shall prevail .",
+    "entities": [
+      {
+        "text": "California Escrow Law",
+        "label": "LEGISLATION/ACT"
+      }
+    ]
+  },
+  {
+    "clause": "Should any of the terms , conditions or provisions of this Agreement conflict with the California Escrow Law , its rules or regulations , which govern i - Escrow 's business practices.",
+    "entities": [
+      {
+        "text": "California Escrow Law",
+        "label": "LEGISLATION/ACT"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "That i - Escrow reasonably believes such a conflict exists.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I - Escrow will give 2TheMart written notice of such conflict.",
+    "entities": [
+      {
+        "text": "I - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "The parties will use their best efforts to resolve such conflict.",
+    "entities": []
+  },
+  {
+    "clause": "EACH PARTY PROVIDES ALL MATERIALS AND SERVICES TO THE OTHER PARTY \" . \".",
+    "entities": []
+  },
+  {
+    "clause": "AS IS.",
+    "entities": []
+  },
+  {
+    "clause": "EACH PARTY DISCLAIMS ALL WARRANTIES AND CONDITIONS , EXPRESS , IMPLIED OR STATUTORY , INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF TITLE , NON-.",
+    "entities": []
+  },
+  {
+    "clause": "INFRINGEMENT, MERCHANTABILITY ANDFITNESS FOR A PARTICULAR PURPOSE.",
+    "entities": []
+  },
+  {
+    "clause": "Each party acknowledges .",
+    "entities": []
+  },
+  {
+    "clause": "That it has not entered into this Agreement in reliance upon any warranty or representation except those specifically set forth herein.",
+    "entities": []
+  },
+  {
+    "clause": "The term of this Agreement shall continue for one ( 1 ) year following the Launch Date , .",
+    "entities": []
+  },
+  {
+    "clause": "Unless earlier terminated as provided herein.",
+    "entities": []
+  },
+  {
+    "clause": "This Agreement may be renewed for any number of successive one ( 1 ) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty ( 30 ) days before the expiration of the term then in effect .",
+    "entities": []
+  },
+  {
+    "clause": "In the event , the term of this Agreement shall be automatically renewed for another one ( 1 ) year .",
+    "entities": []
+  },
+  {
+    "clause": "That either party does not give such notice.",
+    "entities": []
+  },
+  {
+    "clause": "In addition to other remedies , by providing written notice , a party may immediately terminate this Agreement : ( a ) , or ( b ).",
+    "entities": []
+  },
+  {
+    "clause": "That may be available to it.",
+    "entities": []
+  },
+  {
+    "clause": "( a ) , or ( b ).",
+    "entities": []
+  },
+  {
+    "clause": "If the other party materially breaches this Agreement and fails to cure that breach within sixty ( 60 ) days after receiving written notice of the breach.",
+    "entities": []
+  },
+  {
+    "clause": "As provided in Sections 2.2 [ INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT ] , 2.4.",
+    "entities": []
+  },
+  {
+    "clause": "[RESTRICTIONS ON COMMUNICATIONS], or 12.4.",
+    "entities": []
+  },
+  {
+    "clause": "If a majority of the equity securities of either 2TheMart or i-Escrow, Inc.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i-Escrow, Inc.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "( ) are acquired by another company during the term of this Agreement either company may terminate this Agreement , without liability , by giving a thirty ( 30 ) days written notice to the other party .",
+    "entities": []
+  },
+  {
+    "clause": "Except that i - Escrow may sell all or a majority of its equity securities or voting interests to i-Escrow.com , and i-Escrow.com may sell all or a majority of its equity securities or voting interests to i - Escrow 's existing shareholders , without triggering the foregoing.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i-Escrow.com",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Giving a thirty ( 30 ) days written notice to the other party.",
+    "entities": []
+  },
+  {
+    "clause": "Either party may terminate or suspend this Agreement effective immediately and without liability upon written notice to the other party :.",
+    "entities": []
+  },
+  {
+    "clause": "If any one of the following events occurs.",
+    "entities": []
+  },
+  {
+    "clause": "( a ) the other party files a voluntary petition in bankruptcy or otherwise seeks protection under any law for the protection of debtors ;.",
+    "entities": []
+  },
+  {
+    "clause": "( b ) a proceeding is instituted against the other party under any provision of any bankruptcy laws ;.",
+    "entities": []
+  },
+  {
+    "clause": "Which is not dismissed within ninety ( 90 ) days.",
+    "entities": []
+  },
+  {
+    "clause": "( c ) the other party is adjudged bankrupt ;.",
+    "entities": []
+  },
+  {
+    "clause": "( d ) a court assumes jurisdiction of all or a substantial portion of the assets of the other party under a reorganization law ;.",
+    "entities": []
+  },
+  {
+    "clause": "( e ) a trustee or receiver is appointed by a court for all or a substantial portion of the assets of the other party ;.",
+    "entities": []
+  },
+  {
+    "clause": "The other party becomes insolvent , ceases or suspends all or substantially all of its business.",
+    "entities": []
+  },
+  {
+    "clause": "( g ) the other party makes an assignment of the majority of its assets for the benefit of its creditors .",
+    "entities": []
+  },
+  {
+    "clause": "( a ) all rights granted herein shall terminate.",
+    "entities": []
+  },
+  {
+    "clause": "( c ) each party shall remove the other party 's content and Marks from their servers.",
+    "entities": []
+  },
+  {
+    "clause": "Notwithstanding the foregoing , , all provisions of this Agreement shall survive to the extent necessary .",
+    "entities": []
+  },
+  {
+    "clause": "Unless this Agreement was terminated for a material breach.",
+    "entities": []
+  },
+  {
+    "clause": "For i - Escrow to complete any Customer transactions which are pending at the time of expiration or termination.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Sections 1 , 7 , 8.5 [ EFFECTS OF TERMINATION ] , 9 , 10 , 11 and 12 shall survive expiration or termination of this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "Each party ( the \" Indemnifying Party \" ) shall indemnify the other party ( the \" Indemnified Party \" ) against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees , .",
+    "entities": []
+  },
+  {
+    "clause": "Which the Indemnified Party may incur as a result of claims in any form by third parties arising from the Indemnifying Party 's acts , omissions or misrepresentations to the extent that the Indemnified Party is deemed a principal of the Indemnifying Party.",
+    "entities": []
+  },
+  {
+    "clause": "In addition , 2TheMart shall indemnify i - Escrow against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees , .",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Which i - Escrow may incur as a result of claims in any form by third parties arising from 2TheMart Content.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart Content.",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "In addition , i - Escrow shall indemnify 2TheMart against any and all claims , losses , costs and expenses , including reasonable attorneys ' fees ,.",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Which 2TheMart may incur as a result of claims in any form by third parties arising from i - Escrow.",
+    "entities": [
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "i - Escrow.",
+        "label": "MISCELLANEOUS"
+      }
+    ]
+  },
+  {
+    "clause": "Content and or the Services provided to Customers.",
+    "entities": []
+  },
+  {
+    "clause": "The foregoing obligations are conditioned on the Indemnified Party ( i ) giving the Indemnifying Party notice of the relevant claim.",
+    "entities": []
+  },
+  {
+    "clause": "The foregoing obligations are conditioned on the Indemnified Party ( ii ) cooperating with the Indemnifying Party , at the Indemnifying Party 's expense , in the defense of such claim , and.",
+    "entities": []
+  },
+  {
+    "clause": "The foregoing obligations are conditioned on the Indemnified Party ( iii ) giving the Indemnifying Party the right to control the defense and settlement of any such claim , except .",
+    "entities": []
+  },
+  {
+    "clause": "The Indemnified Party shall have the right to participate in the defense at its expense .",
+    "entities": []
+  },
+  {
+    "clause": "EVEN IF THE PARTIES ARE AWARE OF THE POSSIBILITY OF SUCH DAMAGES.",
+    "entities": []
+  },
+  {
+    "clause": "A party 's \" Confidential Information \" is defined as any confidential or proprietary information of a party.",
+    "entities": []
+  },
+  {
+    "clause": "Which is disclosed to the other party in a writing marked confidential or , if disclosed orally , is identified as confidential at the time of disclosure and is subsequently reduced to a writing marked confidential and delivered to the.",
+    "entities": []
+  },
+  {
+    "clause": "Other party within ten (10) days of disclosure.",
+    "entities": []
+  },
+  {
+    "clause": "Each party shall hold the other party 's Confidential Information in confidence and shall not disclose such Confidential Information to third parties nor use the other party 's Confidential Information for any purpose other than .",
+    "entities": []
+  },
+  {
+    "clause": "Such restrictions shall not apply to Confidential Information .",
+    "entities": []
+  },
+  {
+    "clause": "Which ( a ) is already known by the recipient.",
+    "entities": []
+  },
+  {
+    "clause": "Which ( b ) becomes , through no act or fault of the recipient , publicly known.",
+    "entities": []
+  },
+  {
+    "clause": "Which ( c ) is received by recipient from a third party without a restriction on disclosure or use , or.",
+    "entities": []
+  },
+  {
+    "clause": "Which ( d ) is independently developed by recipient without reference to the Confidential Information.",
+    "entities": []
+  },
+  {
+    "clause": "The restriction on disclosure shall not apply to Confidential Information .",
+    "entities": []
+  },
+  {
+    "clause": "Which is required to be disclosed by a court or government agency.",
+    "entities": []
+  },
+  {
+    "clause": "Upon expiration or termination of this Agreement , within fourteen ( 14 ) days of the other party 's request , each party will return all Confidential Information and other deliverables to the requesting party .",
+    "entities": []
+  },
+  {
+    "clause": "This Agreement will be governed and construed in accordance with the laws of the State of California without giving effect to conflict of laws principles .",
+    "entities": [
+      {
+        "text": "State of California",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "Both parties submit to personal jurisdiction in California and further agree .",
+    "entities": [
+      {
+        "text": "California",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "That any cause of action arising under this Agreement shall be brought in a court in Orange County , California.",
+    "entities": [
+      {
+        "text": "Orange County",
+        "label": "LOCATION"
+      },
+      {
+        "text": "California.",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "HEADINGS.",
+    "entities": []
+  },
+  {
+    "clause": "The remaining provisions will continue in full force without being impaired or invalidated in any way .",
+    "entities": []
+  },
+  {
+    "clause": "If any provision herein is held to be invalid or unenforceable for any reason.",
+    "entities": []
+  },
+  {
+    "clause": "Being impaired or invalidated in any way.",
+    "entities": []
+  },
+  {
+    "clause": "The parties agree to replace any invalid provision with a valid provision .",
+    "entities": []
+  },
+  {
+    "clause": "To replace any invalid provision with a valid provision.",
+    "entities": []
+  },
+  {
+    "clause": "That most closely approximates the intent and economic effect of the invalid provision.",
+    "entities": []
+  },
+  {
+    "clause": "Headings are for reference purposes only and in no way define , limit , construe or describe the scope or extent of such section .",
+    "entities": []
+  },
+  {
+    "clause": "Prior to the release of any press releases or other similar promotional materials related to this Agreement , the releasing party shall submit a written request for approval to the other party with a copy of the materials ,.",
+    "entities": []
+  },
+  {
+    "clause": "To be released.",
+    "entities": []
+  },
+  {
+    "clause": "Which.",
+    "entities": []
+  },
+  {
+    "clause": "Request shall be made no less than three ( 3 ) business days prior to the requested release date .",
+    "entities": []
+  },
+  {
+    "clause": "A party shall not unreasonably withhold or delay the granting of its approval of such materials.",
+    "entities": []
+  },
+  {
+    "clause": "Such approval shall be provided to the other party within one ( 1 ) business day of receipt.",
+    "entities": []
+  },
+  {
+    "clause": "Except , , the party so affected , upon giving prompt notice to the other party , shall be excused from such performance to the extent of such prevention , restriction or interference .",
+    "entities": []
+  },
+  {
+    "clause": "As otherwise provided.",
+    "entities": []
+  },
+  {
+    "clause": "If performance hereunder ( other than payment ) is prevented , restricted or interfered with by any act or condition whatsoever beyond the reasonable control of a party ( a \" force majeure event \" ).",
+    "entities": []
+  },
+  {
+    "clause": "Giving prompt notice to the other party.",
+    "entities": []
+  },
+  {
+    "clause": "However , , either party can terminate this Agreement , without penalty .",
+    "entities": []
+  },
+  {
+    "clause": "If a force majeure event interferes with the operation of this Agreement for sixty ( 60 ) days or more.",
+    "entities": []
+  },
+  {
+    "clause": "Notwithstanding the foregoing , the occurrence of any force majeure event shall not limit either party 's obligations under Section 9 with respect to any third party claim .",
+    "entities": []
+  },
+  {
+    "clause": "As to which the other party seeks indemnification.",
+    "entities": []
+  },
+  {
+    "clause": "The parties are independent contractors.",
+    "entities": []
+  },
+  {
+    "clause": "No agency , partnership , joint venture , employee- employer or franchisor - franchisee relationship is.",
+    "entities": []
+  },
+  {
+    "clause": "Intended or created by this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "Neither party shall make any warranties or representations on behalf of the other party .",
+    "entities": []
+  },
+  {
+    "clause": "Any notices hereunder shall be given to the appropriate party at the address specified below or at such other address .",
+    "entities": []
+  },
+  {
+    "clause": "As the party shall specify in writing.",
+    "entities": []
+  },
+  {
+    "clause": "Notice shall be deemed given : upon personal delivery ; ; or :.",
+    "entities": []
+  },
+  {
+    "clause": "If sent by fax , upon confirmation of receipt.",
+    "entities": []
+  },
+  {
+    "clause": "If sent by a reputable overnight courier with tracking capabilities , one ( 1 ) day after the date of mailing.",
+    "entities": []
+  },
+  {
+    "clause": "To i-Escrow: i-Escrow, Inc. 1730 South Amphlett Blvd., #215 San Mateo, CA 94402 Fax no.",
+    "entities": [
+      {
+        "text": "i-Escrow: i-Escrow, Inc.",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "South Amphlett Blvd.,",
+        "label": "LOCATION"
+      },
+      {
+        "text": "San Mateo, CA",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "(650) 638-7890 Attention:.",
+    "entities": []
+  },
+  {
+    "clause": "President.",
+    "entities": []
+  },
+  {
+    "clause": "With copy to: Fred M. Greguras, Esq.",
+    "entities": [
+      {
+        "text": "Fred M. Greguras,",
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "clause": "Legal Counsel of i-Escrow Fenwick & West LLP Two Palo Alto Square Palo Alto, CA 94306.",
+    "entities": [
+      {
+        "text": "i-Escrow Fenwick & West LLP",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "Palo Alto Square Palo Alto, CA",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "To 2TheMart: Dominic J. Magliarditi President 18301 Von Karman Avenue, 7th Floor Irvine, CA 92612 Fax no.",
+    "entities": [
+      {
+        "text": "Dominic J. Magliarditi",
+        "label": "PERSON"
+      },
+      {
+        "text": "Von Karman Avenue,",
+        "label": "LOCATION"
+      },
+      {
+        "text": "Irvine, CA",
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "clause": "(949) 477-1221.",
+    "entities": []
+  },
+  {
+    "clause": "This Agreement may be executed in one or more counterparts , .",
+    "entities": []
+  },
+  {
+    "clause": "Each of which shall be deemed an original and all of which shall be taken together and deemed to be one instrument.",
+    "entities": []
+  },
+  {
+    "clause": "The parties agree to act in good faith with respect to each provision of this Agreement and any dispute .",
+    "entities": []
+  },
+  {
+    "clause": "To act in good faith with respect to each provision of this Agreement and any dispute.",
+    "entities": []
+  },
+  {
+    "clause": "The parties agree to sign and/or provide such additional documents and/or information .",
+    "entities": []
+  },
+  {
+    "clause": "To sign and/or provide such additional documents and/or information.",
+    "entities": []
+  },
+  {
+    "clause": "As may reasonably be required to carry out the intent of this Agreement and to effectuate its purposes.",
+    "entities": []
+  },
+  {
+    "clause": "The rights and remedies provided herein will be cumulative and not exclusive of any other rights or remedies provided by law or otherwise .",
+    "entities": []
+  },
+  {
+    "clause": "No failure or forbearance by either party to exercise any right or insist upon or enforce performance of any obligation hereunder shall be deemed a waiver or relinquishment to any extent of that or any other right or obligation , in that or any other instance ; rather ,.",
+    "entities": []
+  },
+  {
+    "clause": "Same shall be and shall remain in full force and effect .",
+    "entities": []
+  },
+  {
+    "clause": "Any waiver of any right of a party or any obligation of the other party hereunder must be made in a writing signed by the arty waiving such right or obligation .",
+    "entities": []
+  },
+  {
+    "clause": "This Agreement contains the entire understanding of the parties hereto with respect to the transactions and matters contemplated hereby , supersedes all previous Agreements between i - Escrow and 2TheMart concerning the subject matter ( except for the Confidential Agreement Dated January 4 1999 , ) .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      },
+      {
+        "text": "2TheMart",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Which shall survive this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "No amendments or supplements to this Agreement will be effective for any purpose except by a written Agreement signed by the parties .",
+    "entities": []
+  },
+  {
+    "clause": "No party hereto has relied on any statement , representation or promise of any party or with any other officer , agent , employee or attorney for the other party in executing this Agreement .",
+    "entities": []
+  },
+  {
+    "clause": "Executing this Agreement.",
+    "entities": []
+  },
+  {
+    "clause": "Except as expressly stated herein.",
+    "entities": []
+  },
+  {
+    "clause": "2THEMART.COM, INC.:.",
+    "entities": [
+      {
+        "text": "INC.:.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "I-ESCROW, INC.:.",
+    "entities": [
+      {
+        "text": "I-ESCROW, INC.:.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "By:/s/Dominic J. Magliarditi By:/s/Sanjay Bajaj Name: Dominic J. Magliarditi Name:.",
+    "entities": [
+      {
+        "text": "J. Magliarditi",
+        "label": "PERSON"
+      },
+      {
+        "text": "Bajaj",
+        "label": "PERSON"
+      },
+      {
+        "text": "Dominic J. Magliarditi",
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "clause": "Sanjay Bajaj Title: President Title: VP Business Development Date: 6/21/99 Date: 6/11/99.",
+    "entities": [
+      {
+        "text": "Sanjay Bajaj",
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "clause": "EXHIBIT A.",
+    "entities": []
+  },
+  {
+    "clause": "ESCROW SERVICES DESCRIPTION.",
+    "entities": []
+  },
+  {
+    "clause": "Successful completion of a transaction involves exchange of merchandise with payment .",
+    "entities": []
+  },
+  {
+    "clause": "The buyer has to be satisfied.",
+    "entities": []
+  },
+  {
+    "clause": "She received.",
+    "entities": []
+  },
+  {
+    "clause": "What they thought they were getting.",
+    "entities": []
+  },
+  {
+    "clause": "The seller has to be sure.",
+    "entities": []
+  },
+  {
+    "clause": "To be sure.",
+    "entities": []
+  },
+  {
+    "clause": "He / she gets paid.",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow holds payment from the buyer in trust .",
+    "entities": []
+  },
+  {
+    "clause": "Until the seller sends the merchandise to the buyer.",
+    "entities": []
+  },
+  {
+    "clause": "I - Escrow forwards the payment to the seller by writing a check .",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "Once the buyer accepts the merchandise.",
+    "entities": []
+  },
+  {
+    "clause": "Writing a check.",
+    "entities": []
+  },
+  {
+    "clause": "Your end of auction email contains links to i - Escrow.",
+    "entities": [
+      {
+        "text": "i",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "Escrow.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "When an auction ends.",
+    "entities": []
+  },
+  {
+    "clause": "You go through the following steps to complete your transaction .",
+    "entities": []
+  },
+  {
+    "clause": "Once you have signed up with i - Escrow.",
+    "entities": [
+      {
+        "text": "i - Escrow.",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "To complete your transaction.",
+    "entities": []
+  },
+  {
+    "clause": "Start a transaction by entering the description and price of the merchandise along with email address of the other party .",
+    "entities": []
+  },
+  {
+    "clause": "The other party receives an email from i - Escrow requesting an acknowledgement of the terms of the transaction .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "The buyer pays i - Escrow the agreed upon price , by credit card or other means .",
+    "entities": []
+  },
+  {
+    "clause": "Once the transaction is acknowledged by the other party.",
+    "entities": []
+  },
+  {
+    "clause": "4 . i - Escrow informs the seller , requesting them to ship the merchandise directly to the buyer .",
+    "entities": [
+      {
+        "text": "i - Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "That payment has been received.",
+    "entities": []
+  },
+  {
+    "clause": "Requesting them to ship the merchandise directly to the buyer.",
+    "entities": []
+  },
+  {
+    "clause": "The seller provides i - Escrow with the tracking number of the shipment .",
+    "entities": []
+  },
+  {
+    "clause": "The buyer receives and accepts the merchandise .",
+    "entities": []
+  },
+  {
+    "clause": "7 . i - Escrow sends the check to the seller .",
+    "entities": [
+      {
+        "text": "Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  },
+  {
+    "clause": "For more information about I - Escrow , visit their web - site at www.iescrow.com.",
+    "entities": [
+      {
+        "text": "I",
+        "label": "MISCELLANEOUS"
+      },
+      {
+        "text": "- Escrow",
+        "label": "BUSINESS"
+      }
+    ]
+  }
+]
