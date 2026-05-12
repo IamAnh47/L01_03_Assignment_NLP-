@@ -177,20 +177,32 @@ def extract_syntactic_roles(doc) -> Dict[str, object]:
     # -------------------------
     # PREDICATE
     # -------------------------
+    subject_token_ids = set()
+    object_token_ids = set()
+
+    for token in doc:
+        if token.dep_ in {"nsubj", "nsubjpass", "csubj", "expl"}:
+            subject_token_ids.update(t.i for t in token.subtree)
+
+    for token in doc:
+        if token.dep_ in {"dobj", "obj", "pobj", "attr", "oprd"}:
+            object_token_ids.update(t.i for t in token.subtree)
+
     predicate_tokens = []
 
     for token in root.subtree:
+        if token.i in subject_token_ids:
+            continue
 
-        # skip subjects
-        if token.dep_ in {"nsubj", "nsubjpass", "csubj", "expl"}:
+        if token.i in object_token_ids:
+            continue
+
+        if token.is_punct:
             continue
 
         predicate_tokens.append(token)
 
-    predicate_tokens = sorted(
-        predicate_tokens,
-        key=lambda t: t.i
-    )
+    predicate_tokens = sorted(predicate_tokens, key=lambda t: t.i)
 
     predicate = " ".join(t.text for t in predicate_tokens)
 
